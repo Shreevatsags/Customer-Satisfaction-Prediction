@@ -84,3 +84,9 @@ It analyzes factors such as ticket type, priority, response time, product purcha
    ```bash
    git clone https://github.com/Shreevatsags/Customer-Satisfaction-Prediction.git
    cd Customer-Satisfaction-Prediction
+
+---
+
+## 👨‍💻 Author
+
+**Shreevatsa G S**
